@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Sınav Programım</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: #f8fafc;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        header p {
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .exam-card {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 20px 24px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+            border: 1px solid #334155;
+            display: grid;
+            grid-template-columns: 180px 1fr auto;
+            gap: 20px;
+            align-items: center;
+            border-left: 5px solid #64748b;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .exam-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .exam-card.zorunlu {
+            border-left-color: #f43f5e;
+        }
+
+        .exam-card.secmeli {
+            border-left-color: #0ea5e9;
+        }
+
+        @media (max-width: 768px) {
+            .exam-card {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .exam-date-box {
+                border-right: none !important;
+                border-bottom: 2px solid #334155;
+                padding-right: 0 !important;
+                padding-bottom: 10px;
+            }
+
+            .exam-badges {
+                justify-content: flex-start !important;
+            }
+        }
+
+        .exam-date-box {
+            border-right: 2px solid #334155;
+            padding-right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .exam-day {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #38bdf8;
+        }
+
+        .exam-date {
+            font-size: 0.9rem;
+            color: #cbd5e1;
+            font-weight: 500;
+        }
+
+        .exam-time {
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .exam-info {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .exam-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #f1f5f9;
+        }
+
+        .exam-meta {
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .exam-badges {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .badge {
+            font-size: 0.75rem;
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        .badge-sub {
+            background: #334155;
+            color: #cbd5e1;
+        }
+
+        .badge-type {
+            background: rgba(245, 158, 11, 0.15);
+            color: #fcd34d;
+        }
+
+        .badge-zorunlu {
+            background: rgba(244, 63, 94, 0.15);
+            color: #fda4af;
+        }
+
+        .badge-degil {
+            background: rgba(14, 165, 233, 0.15);
+            color: #7dd3fc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Final Sınav Programım</h1>
+            <p>Kırşehir Ahi Evran Üniversitesi • 2026-2027 Güz Dönemi</p>
+        </header>
+
+        <div class="timeline">
+            <!-- 1. SINAV -->
+            <div class="exam-card zorunlu">
+                <div class="exam-date-box">
+                    <span class="exam-day">Pazartesi</span>
+                    <span class="exam-date">28/12/2026</span>
+                    <span class="exam-time">Saat: 11:00</span>
+                </div>
+                <div class="exam-info">
+                    <span class="exam-title">Devre Analizi</span>
+                    <span class="exam-meta">251121102 • Dr. Öğr. Üyesi Osman Emre ÖZÇİFTLİKÇİ</span>
+                </div>
+                <div class="exam-badges">
+                    <span class="badge badge-type">Final</span>
+                </div>
+            </div>
+
+            <!-- 2. SINAV -->
+            <div class="exam-card zorunlu">
+                <div class="exam-date-box">
+                    <span class="exam-day">Pazartesi</span>
+                    <span class="exam-date">28/12/2026</span>
+                    <span class="exam-time">Saat: 13:00</span>
+                </div>
+                <div class="exam-info">
+                    <span class="exam-title">Veritabanı Yönetim Sistemleri</span>
+                    <span class="exam-meta">251131102 • Arş. Gör. Dr. Büşra YETGİNLER</span>
+                </div>
+                <div class="exam-badges">
+                    <span class="badge badge-type">Final</span>
+                </div>
+            </div>
+
+            <!-- 3. SINAV -->
+            <div class="exam-card zorunlu">
+                <div class="exam-date-box">
+                    <span class="exam-day">Salı</span>
+                    <span class="exam-date">29/12/2026</span>
+                    <span class="exam-time">Saat: 9:00</span>
+                </div>
+                <div class="exam-info">
+                    <span class="exam-title">Lineer Cebir</span>
+                    <span class="exam-meta">251121101 • Dr. Öğr. Üyesi Hasan ALTINBAS</span>
+                </div>
+                <div class="exam-badges">
+                    <span class="badge badge-type">Final</span>
+                </div>
+            </div>
+
+            <!-- 4. SINAV -->
+            <div class="exam-card secmeli">
+                <div class="exam-date-box">
+                    <span class="exam-day">Salı</span>
+                    <span class="exam-date">29/12/2026</span>
+                    <span class="exam-time">Saat: 13:00</span>
+                </div>
+                <div class="exam-info">
+                    <span class="exam-title">Programlamaya Giriş</span>
+                    <span class="exam-meta">251111106 • Öğr. Gör. Dr. Volkan GÜNEŞ</span>
+                </div>
+                <div class="exam-badges">
+                    <span class="badge badge-type">Final</span>
+                </div>
+            </div>
+            <div class="exam-card secmeli">
+                <div class="exam-info">
+                    <span class="exam-title">arada bir gun var 1</span>  
+                </div>
+            </div>
+
+            <!-- 5. SINAV -->
+            <div class="exam-card secmeli">
+                <div class="exam-date-box">
+                    <span class="exam-day">Perşembe</span>
+                    <span class="exam-date">31/12/2026</span>
+                    <span class="exam-time">Saat: 9:00</span>
+                </div>
+                <div class="exam-info">
+                    <span class="exam-title">Web Programlama</span>
+                    <span class="exam-meta">251121104 Prof. Dr. Mustafa YAĞCI </span>
+                </div>
+                <div class="exam-badges">
+                    <span class="badge badge-type">Final</span>
+                </div>
+            </div>
+
+            <!-- 6. SINAV (YENİ EKLENDİ) -->
+            <div class="exam-card secmeli">
+                <div class="exam-date-box">
+                    <span class="exam-day">Perşembe</span>
+                    <span class="exam-date">31/12/2026</span>
+                    <span class="exam-time">Saat: 13:00</span>
+                </div>
+                <div class="exam-info">
+                    <span class="exam-title">Bilgisayar Mühendisliği Kavramları</span>
+                    <span class="exam-meta">251111108 • Dr. Öğr. Üyesi İbrahim ŞANLIALP </span>
+                </div>
+                <div class="exam-badges">
+                    <span class="badge badge-type">Final</span>
+                </div>
+            </div>
+            <div class="exam-card secmeli">
+                <div class="exam-info">
+                    <span class="exam-title">arada 3 gun var</span>  
+                </div>
+            </div>
+
+            <!-- 7. SINAV (YENİ EKLENDİ) -->
+            <div class="exam-card secmeli">
+                <div class="exam-date-box">
+                    <span class="exam-day">Pazartesi</span>
+                    <span class="exam-date">04/01/2027</span>
+                    <span class="exam-time">Saat: 13:00</span>
+                </div>
+                <div class="exam-info">
+                    <span class="exam-title">Mantık Tasarımı</span>
+                    <span class="exam-meta">251121103 • Dr. Öğr. Üyesi Murat IŞIK </span>
+                </div>
+                <div class="exam-badges">
+                    <span class="badge badge-type">Final</span>
+                </div>
+            </div>
+
+            <!-- 8. SINAV -->
+            <div class="exam-card zorunlu">
+                <div class="exam-date-box">
+                    <span class="exam-day">Pazartesi</span>
+                    <span class="exam-date">04/01/2027</span>
+                    <span class="exam-time">Saat: 15:00</span>
+                </div>
+                <div class="exam-info">
+                    <span class="exam-title">İşletim Sistemleri</span>
+                    <span class="exam-meta">251131104 •Öğr. Gör. Dr. Volkan GÜNEŞ </span>
+                </div>
+                <div class="exam-badges">
+                    <span class="badge badge-type">Final</span>       
+                </div>
+            </div>
+            <div class="exam-card secmeli">
+                <div class="exam-info">
+                    <span class="exam-title">arada 2 gun var</span>  
+                </div>
+            </div>
+
+            <!-- 9. SINAV -->
+            <div class="exam-card secmeli">
+                <div class="exam-date-box">
+                    <span class="exam-day">Perşembe</span>
+                    <span class="exam-date">07/01/2027</span>
+                    <span class="exam-time">Saat: 11:00</span>
+                </div>
+                <div class="exam-info">
+                    <span class="exam-title">Veri Yapıları</span>
+                    <span class="exam-meta">251121105 •Dr. Öğr. Üyesi Mehmet Ali YALÇINKAYA </span>
+                </div>
+                <div class="exam-badges">
+                    <span class="badge badge-type">Final</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
